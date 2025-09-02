@@ -1,0 +1,716 @@
+.menubar {
+    padding: 20px 50px;
+}
+
+/* This targets the font size of the name of the company Name of the Company which is in a tag*/
+
+.page-name {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.page-name a {
+    font-size:  45px !important;
+    color: black !important;
+}
+
+.menu-content-space {
+    width: 65%;
+}
+
+.menubar a {
+    font-size: 18px;
+    color: black;
+    font-weight: 600 !important;
+}
+
+
+.menubar a:hover {
+    color: orange;
+}
+
+.mobile-form-button {
+    border-radius: 50px !important;
+    padding: 12px 20px 12px 60px !important;
+}
+
+.mobile-form-button:hover {
+    color: orange !important;
+    background-color: rgb(0, 0, 0) !important;
+}
+
+.mobile-form {
+    position: relative;
+}
+
+.mobile-form i {
+    color: rgb(255, 255, 255);
+    padding: 13px 15px;
+    background-color: #ff002d;
+    border-radius: 50%;
+    position:absolute;
+}
+
+/* Section 1 => The Image slider part */
+
+.slider {
+    position: relative;
+}
+
+.image-banner-content {
+    position: absolute !important;
+    left: 20% !important;
+    top: 35%;
+    right: 0 !important;
+    text-align: start !important;
+}
+
+.image-banner img{
+    height: 90vh;
+}
+
+.image-banner h4 {
+    background-color:white;
+    color: black;
+    padding: 8px;
+    width: 270px;
+    text-align: center;
+}
+
+.image-banner span {
+    color: orangered !important;
+}
+
+.image-banner-content p {
+    font-size: 62px;
+    font-weight: 700;
+}
+
+/* Section 2 => The Grid Part */
+
+.containers {
+    padding: 15px 5px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    width: auto;
+    text-align: center;
+    height: 95%;
+}
+
+.containers i {
+      color: orangered;
+      font-size: 48px;
+      align-items: center;
+      text-align: center;
+
+}
+
+.line {
+      height: 1px;
+      width: 80%;
+      background-color: rgba(0, 0, 0, 0.1);
+      margin: 15px 25px;
+    }
+
+.container-grid {  
+      justify-content: space-evenly;
+      padding: 20px 0px;
+}
+
+.w-80 {
+    width: 88% !important;
+}
+
+.grid-1-middle-content h4 {
+    color: orangered;
+}
+
+.grid-1-middle-content h1 {
+    font-weight: 700;
+    font-size: 50px;
+    color: black;
+    padding-bottom: 40px;
+}
+
+.grid-1-acc-content p {
+    font-size: 20px;
+}
+
+.grid-1-acc-content button {
+    font-size: 22px;
+}
+
+.height-form {
+    height: 600px;
+}
+
+.acc-btn:not(.collapsed) {
+    color: orangered !important;
+    background-color: white !important;
+    box-shadow: none;
+
+}
+
+.acc-btn:focus {
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.grid-1-left-icons {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #f84712;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 36px;
+}
+
+.video-view-content {
+    top: 15%;
+    margin-left: 17%;
+}
+
+.video-view-content h4 {
+    color: orangered;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.video-view-content h1 {
+    color: white;
+    font-size: 45px;
+    font-weight: 900;
+    margin-bottom: 100px;
+}
+
+.video-view-content img {
+    border-radius: 12px;
+    width: 1260px;
+}
+
+.play-btn i {
+    color: rgb(243, 85, 37);
+    font-size: 45px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    display: flex;
+    width: 85px;
+    height: 85px;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-btn a {
+    text-decoration: none;
+}
+
+.play-btn {
+    bottom: 25%;
+    left: 45%;
+}
+
+.outercircle {
+    border: 20px solid #d56b44c2;
+    /* opacity: 0.4; */
+    border-radius: 50%;
+}
+
+/* Section 3.5 */
+
+.company-value {
+    margin-top: 20%;
+}
+
+.content-box {
+    background-color: #ffeee9;
+    padding: 25px 65px;
+    margin: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.content-box p {
+    margin-right: 35px;
+    color: #f84712;
+    font-size: 36px;
+    font-weight: 700;
+    align-items: center;
+}
+
+.notification-box {
+    background-color: #f84712;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    top: -20px;
+    right: -20px;
+}
+
+
+    /* Section 3 Video View */
+
+    /* Section 4 => Best part */
+
+.best-part {
+    background-color: #fafafa;
+    margin-top: 100px;
+    height: 130vh;
+}
+
+.best-part-middle {
+    margin-top: -140px;
+}
+
+.best-part-content h4 {
+    color: orangered;
+    font-weight: 800;
+
+}
+
+.best-part-content h1 {
+    font-weight: 700;
+    font-size: 42px;
+    margin-top: 40px;
+}
+
+.best-part-middle-button {
+    font-size: 25px !important;
+    background-color: black !important;
+    color: white !important;
+    margin-left: 30px !important;
+    border-radius:10px;
+}
+
+.best-part-middle-button:active {
+    background-color: #f84712 !important; 
+}
+
+.no-tab-border {
+  border: none !important;
+  text-decoration: none !important;
+}
+
+
+.grid-2-left {
+    padding: 15px 10px;
+}
+
+.grid-2-left p {
+    font-size: 22px
+}
+
+.grid-2-right h1{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.grid-2-right p {
+    font-size: 20px;
+    line-height: 2;
+    color: rgba(0, 0, 0, 0.601);
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.grid-2-right-btn {
+    /* background-color: black !important; */
+    height: 80px !important;
+    width: 350px !important;
+}
+
+.grid-2-right-icon {
+    height: 80px !important;
+    width: 80px !important;
+    color: orange;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Section 5 => Cards */
+
+.card-topic h4 {
+    color: orangered;
+}
+
+.card-topic h1 {
+    font-weight: 700;
+    color: black;
+    font-size: 52px;
+}
+
+
+.cards h5 {
+    font-size: 32px;
+}
+
+.cards p {
+    font-size: 22px;
+}
+
+.card-format {
+    padding: 30px 5% !important;
+}
+
+.card-content {
+    width: 27rem !important;
+    padding: 15px;
+    background-color:#f0eded !important;
+}
+
+.card-content img {
+    border-radius: 20px;
+}
+
+.card-body-heading p {
+    font-size: 20px;
+    background-color: #fbd9cf;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.card-body-heading h3 {
+    font-size: 22px;
+    color: orangered;
+    padding: 10px;
+    font-weight: 900;
+}
+
+.card-body h6 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* .acc-btn {
+    color: orangered;
+    background-color: black;
+} */
+
+.card-btn {
+    width: 200px;
+    height: 60px;
+    border-radius: 50px !important;
+    padding: 12px !important;
+    font-size: 20px !important;
+}
+
+.card-btn:hover {
+    color: orangered !important;
+    background-color: black !important;
+}
+
+/* Contact Part Section 6 */
+
+.contact-heading h4 {
+    color: orangered;
+    font-size: 38px;
+}
+
+.contact-heading h1 {
+    font-weight: 800; 
+    font-size: 48px;  
+    color: white; 
+}
+
+.contact-heading {
+    top: 10%;
+    left: 40%;
+}
+
+.contact-map {
+    top: -250px;
+    left: 150px;
+}
+
+.contact-detail-left-bottom {
+    margin-top: 40%;
+    margin-left: 18%;
+}
+
+.left-bottom-1 {
+    background-color:#ffffff;
+    padding: 20px 70px;
+    border-radius: 10px;
+    box-shadow:  0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23) ;
+}
+
+.left-bottom-1 i{
+    color: orangered;
+    font-size: 32px;
+}
+
+.left-bottom-1-1 h4 {
+    font-weight: 700;
+    padding-left: 40px;
+}
+
+.form-label {
+    margin-left: -400px;
+    font-size: 20px;
+}
+
+.form-button {
+    margin: 23px 0px 20px -300px;
+    padding: 15px 35px;
+    border-radius: 30px;
+    color: white;
+    background-color: black;
+    border: none;
+    font-size: 18px;
+}
+
+
+.contact-form-input {
+    height: 55px;
+    border-radius: 20px !important;
+    background-color: #fafafa !important;
+}
+
+
+.contact-form-textarea {
+    height: 110px;
+    border-radius: 10px !important;
+    background-color: #fafafa !important;
+}
+
+.error-message {
+    color: red;
+    font-size: 10px;
+    padding: 6px 140px 0px 0px;
+    text-align: left;
+}
+
+.error-box {
+    border: 1px solid red;
+}
+
+
+/* Media Query */
+
+@media(min-width:320px) and (max-width:480px) {
+    .menubar {
+        position: relative;
+    }
+    .mobile-content {
+        position: absolute;
+        top: 80px !important;
+        left: -155px !important;
+        width: 171%;
+        z-index: 2;
+        background-color: white;
+    }
+    .mobile-form {
+        align-items: end;
+        justify-content:end;
+    }
+
+    .mobile-form i {
+        left: 215px;
+    }
+
+    
+    /* .custom-padding {
+        padding-left: 150px ;
+        padding-right: 150px !important;
+    } */
+
+    /* Section 2*/
+
+    .image-banner-content {
+        top: 25%;
+    }
+
+    .image-banner-content h4 {
+        font-size: 20px;
+    } 
+
+    .image-banner-content p {
+        font-size: 35px;
+    }
+
+    .grid-1-acc-content p {
+    font-size: 16px;
+    }
+
+    .height-form {
+        height: 400px;
+    }
+
+    .grid-1-acc-content button {
+    font-size: 18px;
+    }
+
+    .grid-1-left-icons {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .grid-1-left {
+        margin-bottom: 40px;
+    }
+
+
+    /* Section 3 Video View */
+
+    .video-view {
+        width: 100%;
+    }
+
+    .video-view-bg {
+        height: 70vh;
+    }
+
+    .video-view-content {
+        width: 100%;
+        margin: 0;
+    }
+
+    .video-view-content img {
+        width: 80%;
+        height: 175px;
+    }
+
+    .video-view-content h4{
+        font-size: 18px;
+    }
+
+    .video-view-content h1 {
+        font-size: 25px;
+        margin-bottom: 55px;
+    }
+
+    .play-btn {
+        top: 65%;
+        left: 41%;
+
+    }
+
+    .play-btn i {
+        width: 45px;
+        height: 45px;
+        font-size: 28px;
+    }
+
+    .outercircle {
+        border: 10px solid #d56b44c2;
+    }
+
+    .best-part-middle {
+        top: 100px;
+    }
+
+    .best-part {
+        margin-bottom: 330%;
+    }
+
+    /* Section 3.5 */
+
+    /* Section 5 */
+
+    .card-topic {
+        margin-top: 85rem !important;
+    }
+
+    .card-format {
+    padding: 10px 5% !important;
+}
+
+.card-content {
+    width: 22rem !important;
+}
+
+
+/*  Section 6 */
+
+.contact-page img {
+    height: 450px;
+}
+
+.contact-heading {
+    left: 7%;
+
+}
+
+.contact-heading h4 {
+    font-size: 30px;
+}
+
+.contact-heading h1 {
+    font-size: 38px;
+}
+
+.contact-map {
+    left: 20px;
+    top: -150px;
+    width: 95%;
+    height: 400px;
+}
+
+.left-bottom-1 {
+    margin-top: 280px;
+    margin-left: -30px;
+    width: 315px;
+    margin-bottom: 15px;
+}
+
+.left-bottom-2 {
+    margin-top: -260px;
+    margin-left: -80px !important;
+}
+
+.contact-right-form {
+    margin-left: 29px !important;
+    margin-top: 170% !important;
+}
+
+.contact-form-label {
+    margin-left: -180px;
+}
+
+.contact-form-input {
+    height: 30px;
+}
+
+.contact-form-textarea {
+    height: 70px;
+}
+
+.form-button {
+    margin: 0;
+    padding: 10px 20px;
+}
+
+
+/* Last Part */
+
+.left-bottom {
+    display: block !important;
+}
+
+.foot-part p {
+    padding: 20px 10px !important;
+    font-size: 20px !important;
+    margin-top: 1300px !important;
+}
+
+
+}
+
+
+/*  For Bigger Screen kind of */
+
+/* @media (max-width < 767){
+    .grid-1-left img {
+        height: 40vh;
+    }
+} */

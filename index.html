@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <title>Rent it</title>
+  </head>
+  <body>
+    <!-- This is the Header Part -->
+    <header class="menubar">
+      <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid justify-content-around">
+          <div class="page-name">
+            <a class="navbar-brand" href="#">Villa</a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+          <div class="menu-content-space ms-auto mobile-content">
+            <div
+              class="collapse navbar-collapse menubar-space"
+              id="navbarSupportedContent"
+            >
+              <ul class="navbar-nav d-flex justify-content-evenly w-75 ms-auto">
+                <li class="nav-item">
+                  <a
+                    class="nav-link active text-warning fw-bold"
+                    aria-current="page"
+                    href="#"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Property</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Property Details</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Contact Us
+                  </a>
+                </li>
+              </ul>
+
+              <form class="d-flex mobile-form d-none d-md-block" role="search">
+                <i class="bi bi-calendar"></i>
+                <button
+                  class="btn btn-dark header-btn mobile-form-button"
+                  type="submit"
+                >
+                  Schedule a Detail
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Section-1 the image carousel part -->
+    <section class="slider">
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active image-banner">
+            <img
+              src="./assets/banner-01.jpg"
+              class="d-block w-100"
+              alt="Banner1"
+            />
+            <div class="carousel-caption d-md-block image-banner-content">
+              <h4>Toronto, <span>Canada</span></h4>
+              <p>HURRY <br />GET THE BEST <br />VILLA FOR YOU</p>
+            </div>
+          </div>
+          <div class="carousel-item image-banner">
+            <img
+              src="./assets/banner-02.jpg"
+              class="d-block w-100"
+              alt="Banner"
+            />
+            <div class="carousel-caption d-md-block image-banner-content">
+              <h4>MELBOURNE, <span>Australia</span></h4>
+              <p>BE QUICK <br />GET THE BEST <br />VILLA IN <br />TOWN</p>
+            </div>
+          </div>
+          <div class="carousel-item image-banner">
+            <img
+              src="./assets/banner-03.jpg"
+              class="d-block w-100"
+              alt="Banner"
+            />
+            <div class="carousel-caption d-md-block image-banner-content">
+              <h4>Miami, <span>South Florida</span></h4>
+              <p>ACT NOW <br />GET THE<br />HIGHEST LEVEL <br />PENTHOUSE</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section - 2 Grid formation works -->
+    <section class="grid-1">
+      <div class="grid-1-container container-fluid w-80 py-5">
+        <div class="row">
+          <div class="col-md-3">
+            <div class="grid-1-left position-relative">
+              <img src="./assets/chair.jpg" alt="" class="w-100 height-form" />
+              <div class="grid-1-left-icon">
+                <i
+                  class="bi bi-pencil-square position-absolute top-100 start-0 translate-middle grid-1-left-icons"
+                ></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="grid-1-middle-content">
+              <h4>| Featured</h4>
+              <h1>Best Apartment <br />& Sea View</h1>
+            </div>
+            <div class="accordion grid-1-acc-content" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button acc-btn"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    Best Useful Links ?
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>This is the first item’s accordion body.</strong>
+                      It is shown by default, until the collapse plugin adds the
+                      appropriate classes that we use to style each element.
+                      These classes control the overall appearance, as well as
+                      the showing and hiding via CSS transitions. You can modify
+                      any of this with custom CSS or overriding our default
+                      variables. It’s also worth noting that just about any HTML
+                      can go within the <code>.accordion-body</code>, though the
+                      transition does limit overflow.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed acc-btn"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="false"
+                    aria-controls="collapseTwo"
+                  >
+                    How does this work ?
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>This is the second item’s accordion body.</strong>
+                      It is hidden by default, until the collapse plugin adds
+                      the appropriate classes that we use to style each element.
+                      These classes control the overall appearance, as well as
+                      the showing and hiding via CSS transitions. You can modify
+                      any of this with custom CSS or overriding our default
+                      variables. It’s also worth noting that just about any HTML
+                      can go within the <code>.accordion-body</code>, though the
+                      transition does limit overflow.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed acc-btn"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                    aria-expanded="false"
+                    aria-controls="collapseThree"
+                  >
+                    Why is Villa Agency is the best?
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>This is the third item’s accordion body.</strong>
+                      It is hidden by default, until the collapse plugin adds
+                      the appropriate classes that we use to style each element.
+                      These classes control the overall appearance, as well as
+                      the showing and hiding via CSS transitions. You can modify
+                      any of this with custom CSS or overriding our default
+                      variables. It’s also worth noting that just about any HTML
+                      can go within the <code>.accordion-body</code>, though the
+                      transition does limit overflow.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="containers">
+              <div class="container-grid d-flex">
+                <i class="bi bi-beaker"></i>
+                <div class="container-grid-content">
+                  <h3>250m<sup>2</sup></h3>
+                  <p>Total flat surface</p>
+                </div>
+              </div>
+              <div class="line"></div>
+
+              <div class="container-grid d-flex">
+                <i class="bi bi-pencil-square"></i>
+                <div class="container-grid-content">
+                  <h3>Contract</h3>
+                  <p>Contract Ready</p>
+                </div>
+              </div>
+              <div class="line"></div>
+
+              <div class="container-grid d-flex">
+                <i class="bi bi-house-gear"></i>
+                <div class="container-grid-content">
+                  <h3>Payment</h3>
+                  <p>Payment Process</p>
+                </div>
+              </div>
+              <div class="line"></div>
+
+              <div class="container-grid d-flex">
+                <i class="bi bi-lock"></i>
+                <div class="container-grid-content">
+                  <h3>Safety</h3>
+                  <p>24/7 under Control</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 Video View  -->
+
+    <section>
+      <div class="video-view position-relative">
+        <img src="./assets/video-bg.jpg" alt="" class="w-100 video-view-bg" />
+        <div class="video-view-content text-center position-absolute">
+          <h4>| Video View</h4>
+          <h1>
+            Get Closer View & <br />
+            Diffrent Feeling
+          </h1>
+          <img src="./assets/video-frame.jpg" alt="" />
+          <div class="play-btn position-absolute">
+            <div class="outercircle">
+              <a href="#"><i class="bi bi-play-fill"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3.5 Company Values  -->
+    <section class="Company-values">
+      <div
+        class="company-value d-block d-md-flex align-items-center justify-content-evenly"
+      >
+        <div
+          class="content-box position-relative d-flex justify-content-evenly"
+        >
+          <p>34</p>
+          <h4>Buildings <br />Finished now</h4>
+          <div class="notification-box position-absolute"></div>
+        </div>
+
+        <div
+          class="content-box position-relative d-flex justify-content-evenly"
+        >
+          <p>12</p>
+          <h4>Years <br />Experience</h4>
+          <div class="notification-box position-absolute"></div>
+        </div>
+
+        <div
+          class="content-box position-relative d-flex justify-content-evenly"
+        >
+          <p>24</p>
+          <h4>Awards <br />Won 2023</h4>
+          <div class="notification-box position-absolute"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 => Tough Part (may be) -->
+    <section class="best-part">
+      <div class="container py-5">
+        <div class="col-md-4 best-part-content">
+          <h4>| Best Deals</h4>
+          <h1>Find Your Best Deals<br />Right Now!</h1>
+        </div>
+      </div>
+
+      <div class="container-fluid w-80 best-part-left position-relative">
+        <div class="col-md-12 best-part-middle position-absolute">
+          <nav>
+            <div
+              class="d-flex justify-content-end"
+              style="margin-bottom: 180px"
+            >
+              <div
+                class="nav nav-tabs no-tab-border position-absolute"
+                id="nav-tab"
+                role="tablist"
+              >
+                <button
+                  class="nav-link no-border active best-part-middle-button"
+                  id="nav-home-tab"
+                  style="margin: 10px"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nav-home"
+                  type="button"
+                  role="tab"
+                  aria-controls="nav-home"
+                  aria-selected="true"
+                >
+                  Apartment
+                </button>
+                <button
+                  class="nav-link no-border best-part-middle-button"
+                  style="margin: 10px"
+                  id="nav-profile-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nav-profile"
+                  type="button"
+                  role="tab"
+                  aria-controls="nav-profile"
+                  aria-selected="false"
+                >
+                  Villa House
+                </button>
+                <button
+                  class="nav-link no-border best-part-middle-button"
+                  id="nav-contact-tab"
+                  style="margin: 10px"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nav-contact"
+                  type="button"
+                  role="tab"
+                  aria-controls="nav-contact"
+                  aria-selected="false"
+                >
+                  Penthouse
+                </button>
+              </div>
+            </div>
+          </nav>
+          <div class="tab-content" id="nav-tabContent">
+            <div
+              class="tab-pane fade show active"
+              id="nav-home"
+              role="tabpanel"
+              aria-labelledby="nav-home-tab"
+              tabindex="0"
+            >
+              <div class="grid-1-container container-fluid py-5">
+                <div class="row">
+                  <div class="col-md">
+                    <div class="containers">
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left mt-5"
+                      >
+                        <p>Total Flat Size</p>
+                        <h4><strong>185 m2</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Floor Number</p>
+                        <h4><strong>26th</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Number of Rooms</p>
+                        <h4><strong>4</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Parking Available</p>
+                        <h4><strong>Yes</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Payment Process</p>
+                        <h4><strong>Bank</strong></h4>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-5 py-5">
+                    <div class="grid-1-left position-relative">
+                      <img
+                        src="./assets/deal-01.jpg"
+                        alt=""
+                        class="w-100 height-form"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-md grid-2-right px-1">
+                    <h1>Extra About Property</h1>
+                    <p>
+                      Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                      Dolorem ducimus rerum in reiciendis beatae officia sequi
+                      consectetur, eaque itaque unde iusto, earum, facere
+                      cupiditate veniam iure illo? Error, laboriosam dolorum!
+                      <br /><br />
+                      When you need free CSS templates, you can simply type
+                      TemplateMo in any search engine website. In addition, you
+                      can type TemplateMo Portfolio, TemplateMo One Page
+                      Layouts, etc.
+                    </p>
+
+                    <form
+                      class="d-flex mobile-form d-none d-md-block"
+                      role="search"
+                    >
+                      <i class="bi bi-calendar grid-2-right-icon"></i>
+                      <button
+                        class="btn btn-dark header-btn mobile-form-button grid-2-right-btn"
+                        type="submit"
+                      >
+                        Schedule a Detail
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-profile"
+              role="tabpanel"
+              aria-labelledby="nav-profile-tab"
+              tabindex="0"
+            >
+              <div class="grid-1-container container-fluid py-5">
+                <div class="row">
+                  <div class="col-md">
+                    <div class="containers h-100">
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left mt-5"
+                      >
+                        <p>Total Flat Size</p>
+                        <h4><strong>185 m2</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Floor Number</p>
+                        <h4><strong>26th</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Number of Rooms</p>
+                        <h4><strong>4</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Parking Available</p>
+                        <h4><strong>Yes</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Payment Process</p>
+                        <h4><strong>Bank</strong></h4>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-5 py-5">
+                    <div class="grid-1-left position-relative">
+                      <img
+                        src="./assets/deal-02.jpg"
+                        alt=""
+                        class="w-100 height-form"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-md grid-2-right">
+                    <h1>Deatailed Info About Property</h1>
+                    <p>
+                      Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                      Dolorem ducimus rerum in reiciendis beatae officia sequi
+                      consectetur, eaque itaque unde iusto, earum, facere
+                      cupiditate veniam iure illo? Error, laboriosam dolorum!
+                      <br /><br />
+                      When you need free CSS templates, you can simply type
+                      TemplateMo in any search engine website. In addition, you
+                      can type TemplateMo Portfolio, TemplateMo One Page
+                      Layouts, etc.
+                    </p>
+
+                    <form
+                      class="d-flex mobile-form d-none d-md-block"
+                      role="search"
+                    >
+                      <i class="bi bi-calendar grid-2-right-icon"></i>
+                      <button
+                        class="btn btn-dark header-btn mobile-form-button grid-2-right-btn"
+                        type="submit"
+                      >
+                        Schedule a Detail
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="nav-contact"
+              role="tabpanel"
+              aria-labelledby="nav-contact-tab"
+              tabindex="0"
+            >
+              <div class="grid-1-container container-fluid py-5">
+                <div class="row">
+                  <div class="col-md">
+                    <div class="containers h-100">
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left mt-4"
+                      >
+                        <p>Total Flat Size</p>
+                        <h4><strong>185 m2</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Floor Number</p>
+                        <h4><strong>26th</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Number of Rooms</p>
+                        <h4><strong>4</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Parking Available</p>
+                        <h4><strong>Yes</strong></h4>
+                      </div>
+                      <div class="line"></div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between grid-2-left"
+                      >
+                        <p>Payment Process</p>
+                        <h4><strong>Bank</strong></h4>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-5 py-5">
+                    <div class="grid-1-left position-relative">
+                      <img
+                        src="./assets/deal-03.jpg"
+                        alt=""
+                        class="w-100 height-form"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-md grid-2-right">
+                    <h1>Additinal info About Property</h1>
+                    <p>
+                      Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                      Dolorem ducimus rerum in reiciendis beatae officia sequi
+                      consectetur, eaque itaque unde iusto, earum, facere
+                      cupiditate veniam iure illo? Error, laboriosam dolorum!
+                      <br /><br />
+                      When you need free CSS templates, you can simply type
+                      TemplateMo in any search engine website. In addition, you
+                      can type TemplateMo Portfolio, TemplateMo One Page
+                      Layouts, etc.
+                    </p>
+
+                    <form
+                      class="d-flex mobile-form d-none d-md-block"
+                      role="search"
+                    >
+                      <i class="bi bi-calendar grid-2-right-icon"></i>
+                      <button
+                        class="btn btn-dark header-btn mobile-form-button grid-2-right-btn"
+                        type="submit"
+                      >
+                        Schedule a Detail
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 => Cards -->
+    <section>
+      <div
+        class="card-topic d-flex flex-column align-items-center justify-content-center text-center py-5"
+      >
+        <h4 class="pt-5 pb-2">| Properties</h4>
+        <h1>
+          We Provide the Best <br />
+          Property You Like
+        </h1>
+      </div>
+
+      <div class="cards py-5">
+        <div class="container-fluid text-center">
+          <div class="row">
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-01.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-02.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-03.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards py-5">
+        <div class="container-fluid text-center">
+          <div class="row">
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-01.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-02.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 mb-3 card-format">
+              <div class="card card-content" style="width: 18rem">
+                <img
+                  src="./assets/deal-03.jpg"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <div class="d-flex justify-content-between card-body-heading">
+                    <p><strong>Luxury Content</strong></p>
+                    <h3>$234,000</h3>
+                  </div>
+                  <h6>18, South Street, Dubai-28</h6>
+                  <div class="d-flex mt-5">
+                    <p class="pe-4">Bedroom: <strong>8</strong></p>
+                    <p>Bathroom: <strong>8</strong></p>
+                  </div>
+                  <div class="d-flex">
+                    <p class="pe-3">Area: <strong>542</strong></p>
+                    <p class="pe-3">Floor: <strong>6</strong></p>
+                    <p>Parking: <strong>6 spots</strong></p>
+                  </div>
+                  <div class="line"></div>
+                  <a href="#" class="btn btn-dark card-btn my-5"
+                    >Schedule a Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6 => Last Part -->
+
+    <section>
+      <div class="contact-page position-relative py-65">
+        <img src="./assets/contact-bg.jpg" class="w-100" alt="" />
+        <div class="contact-heading position-absolute text-center">
+          <h4>| Contact Us</h4>
+          <h1 class="py-5">
+            Get in touch with <br />
+            Our Agents
+          </h1>
+        </div>
+
+        <div class="contact-details position-absolute">
+          <div class="container text-center">
+            <div class="row">
+              <div class="col-12 col-md-7">
+                <div class="contact-detail-left position-absolute">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15808.709395935091!2d78.73484264937223!3d11.376045920982662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bab094a793e4679%3A0x6566f0d0761db277!2sThaluthalai%2C%20Tamil%20Nadu%20621103!5e1!3m2!1sen!2sin!4v1754578498050!5m2!1sen!2sin"
+                    width="800"
+                    height="500"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="rounded-3 contact-map position-absolute"
+                  ></iframe>
+
+                  <div class="contact-detail-left-bottom">
+                    <div class="d-block d-md-flex left-bottom">
+                      <div class="left-bottom-1 d-flex me-5">
+                        <i class="bi bi-telephone-outbound"></i>
+                        <div class="left-bottom-1-1 text-center">
+                          <h4>987654321</h4>
+                          <p class="ps-4">Phone Number</p>
+                        </div>
+                      </div>
+
+                      <div class="left-bottom-2">
+                        <div class="left-bottom-1 d-flex ms-5">
+                          <i class="bi bi-envelope"></i>
+                          <div class="left-bottom-1-1 text-center">
+                            <h4>info@mail.com</h4>
+                            <p>Buisness Email</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="col-12 col-md-5 contact-right-form"
+                style="margin-top: -250px; margin-left: 1200px;"
+              >
+                <div class="final-form p-4 rounded-2 shadow" style="background-color: rgb(255, 255, 255);">
+                  <form id="forms" novalidate>
+                    <h1>Contact Form</h1>
+                    <div class="mb-3">
+                      <label class="form-label contact-form-label">Name: </label>
+                      <input type="text" class="form-control contact-form-input error-box" name="fullname" id="fullname" placeholder="Enter Your Name">
+                      <div class="error-message" id="name-error"></div>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label contact-form-label">Email: </label>
+                      <input type="email" class="form-control contact-form-input error-box" name="fullmail" id="fullmail" placeholder="Enter Your Email">
+                      <div class="error-message" id="mail-error"></div>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label contact-form-label">Subject: </label>
+                      <input type="text" class="form-control contact-form-input error-box" name="fullsubject" id="fullsubject" placeholder="Enter the Subject">
+                      <div class="error-message" id="subject-error"></div>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label contact-form-label">Message </label>
+                      <textarea name="" class="form-control contact-form-textarea error-box" name="feedback" id="feedback" rows="4" id="" placeholder="Enter your Feedback"></textarea>
+                      <div class="error-message" id="feedback-error"></div>
+                    </div>
+                    <button type="submit" class="form-button reg-btn">Send Message</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="background-color: #1e1e1e; margin-top: 550px"
+      class="foot-part"
+    >
+      <p
+        style="
+          color: white;
+          padding: 80px 225px;
+          margin-bottom: 0rem !important;
+          font-size: 22px;
+        "
+      >
+        Copyright © 2048 Villa Agency Co., Ltd. All rights reserved. Design:
+        TemplateMo
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
